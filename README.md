@@ -4,6 +4,8 @@ Panth Sale Filter adds an "On Sale" filter to Magento 2 layered navigation on ca
 
 Product page: [Magento 2 Sale Filter](https://kishansavaliya.com/magento-2-sale-filter.html)
 
+Built by [Kishan Savaliya](https://kishansavaliya.com/about). Need it installed or customised, or need other Magento 2 work? [Hire me](https://kishansavaliya.com/hire-me).
+
 ## Features
 
 - "On Sale" option in layered navigation on category pages and search result pages.
