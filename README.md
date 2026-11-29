@@ -221,7 +221,7 @@ The module has no uninstall script. Check that `panth_salefilter_product_index` 
 ## Support
 
 - Product page: [Magento 2 Sale Filter](https://kishansavaliya.com/magento-2-sale-filter.html)
-- Contact: [kishansavaliya.com/contact](https://kishansavaliya.com/contact)
+- Discord: [discord.gg/jkpZJfQGYP](https://discord.gg/jkpZJfQGYP)
 - Email: kishansavaliyakb@gmail.com
 - Issues: [GitHub issues](https://github.com/mage2sk/module-sale-filter/issues)
 
