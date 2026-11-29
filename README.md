@@ -62,14 +62,14 @@ Cache behaviour:
 |---|---|
 | Magento Open Source | 2.4.4 to 2.4.8 |
 | Adobe Commerce | 2.4.4 to 2.4.8 |
-| PHP | 8.1, 8.2, 8.3, 8.4 |
+| PHP | 8.1, 8.2, 8.3, 8.4, 8.5 |
 | Themes | Luma-based themes (standard layered navigation rendering); Hyva with `mage2kishan/module-sale-filter-hyva` |
 
 Magento constraints in `composer.json`: `magento/framework ^103.0`, `magento/module-catalog ^104.0`, `magento/module-catalog-inventory ^100.4`, `magento/module-catalog-rule ^101.2`, `magento/module-catalog-search ^102.0`, `magento/module-layered-navigation ^100.4`, `magento/module-configurable-product ^100.4`, `magento/module-grouped-product ^100.4`, `magento/module-bundle ^101.0`, `magento/module-config ^101.2`, `magento/module-customer ^103.0`, `magento/module-store ^101.1`, `magento/module-eav ^102.1`, `magento/module-backend ^102.0`, `magento/module-ui ^101.2`.
 
 ## Requirements
 
-- Magento 2.4.4 to 2.4.8 and PHP 8.1 to 8.4.
+- Magento 2.4.4 to 2.4.8 and PHP 8.1 to 8.5.
 - `mage2kishan/module-core` (module `Panth_Core`), installed automatically by Composer.
 - Magento cron running, if the indexer is set to "Update by Schedule".
 - For Hyva themes: `mage2kishan/module-sale-filter-hyva`. The base package lists it under `suggest` only; the Hyva package itself requires `mage2kishan/module-sale-filter` (`^1.0.9`) and `hyva-themes/magento2-default-theme` (`^1.3`).
